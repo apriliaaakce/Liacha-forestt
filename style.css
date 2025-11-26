@@ -1,0 +1,339 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+body {
+  background: #e6f0d4;
+  color: #70843a;
+}
+
+/* NAV */
+.nav-blur {
+  width: 100%;
+  padding: 14px 32px;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  display: flex;
+  justify-content: space-between;
+  position: fixed;
+  top: 0;
+  z-index: 20;
+}
+/* Cart Button */
+.cart-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  margin-right: 16px; /* Jarak dari hamburger */
+}
+.cart-btn a {
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+}
+.cart-btn img {
+  width: 30px;
+  height: px;
+}
+/* Opsional: Hover effect */
+.cart-btn:hover img {
+  opacity: 0.8;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 700;
+}
+.logo span {
+  color: #4a5a2a;
+}
+
+.desktop a {
+  margin-left: 16px;
+  text-decoration: none;
+  font-weight: 600;
+  color: #f1f1e8;
+}
+.desktop a:hover {
+  color: #4a5a2a;
+}
+
+/* MOBILE */
+.hamburger {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+.hamburger .bar {
+  width: 24px;
+  height: 3px;
+  background: #234324;
+  border-radius: 6px;
+}
+
+.mobile-nav {
+  position: fixed;
+  right: -300px;
+  top: 0;
+  width: 260px;
+  height: 100vh;
+  background: #fff;
+  padding: 50px 24px;
+  transition: 0.3s;
+}
+.mobile-nav.open {
+  right: 0;
+}
+.mobile-nav a {
+  display: block;
+  margin-bottom: 12px;
+  text-decoration: none;
+  font-weight: 700;
+  color: #234324;
+}
+.mobile-nav .close {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  background: none;
+  border: none;
+  font-size: 20px;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  padding-left: 6vw;
+  background: url("gambar/matchadigelas.jpeg");
+  color: #f3f4f3;
+  position: relative;
+}
+.hero .overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.3);
+}
+.hero-text {
+  position: relative;
+  max-width: 450px;
+  margin-top: auto;
+  margin-bottom: 15vh;
+  /* Add mask to bottom area to blend text with background */
+  -webkit-mask-image: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 1) 60%,
+    rgba(0, 0, 0, 0)
+  );
+  mask-image: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 1) 60%,
+    rgba(0, 0, 0, 0)
+  );
+  transition: mask-image 0.3s ease;
+}
+.hero-text h1 {
+  font-size: 48px;
+  color: #e8f5e9;
+  filter: drop-shadow(2px 2px 3px rgba(0, 0, 0, 0.5));
+  /* Optional slight upward movement */
+  transform: translateY(-10%);
+  transition: transform 0.3s ease;
+}
+.btn {
+  display: inline-block;
+  padding: 12px 20px;
+  background: #1c6c3f;
+  color: #f3f4f3;
+  text-decoration: none;
+  border-radius: 10px;
+  margin-top: 12px;
+}
+
+/* SECTIONS */
+section {
+  padding: 80px 6vw;
+}
+.section-title {
+  font-size: 28px;
+  margin-bottom: 16px;
+}
+
+/* MENU */
+.menu-container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.menu-card {
+  background: #39633c;
+  width: 260px;
+  padding: 14px;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  color: white;
+}
+/* Menu Card Order Button */
+.btn-order {
+  display: inline-block;
+  padding: 10px 16px;
+  background: #1c6c3f;
+  color: #f3f4f3;
+  text-decoration: none;
+  border-radius: 8px;
+  margin-top: 10px;
+  font-weight: 600;
+  transition: background 0.3s;
+}
+
+.btn-order:hover {
+  background: #145a32;
+}
+
+/* Styling for "https://wa.me/message/ILHINSNPZ4OAN1 */
+.btn-cart {
+  color: #ac6680; /* muted rose pink */
+  background-color: #f9e7e9;
+  border: 1.5px solid #ac6680;
+  padding: 6px 12px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  display: inline-block;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.menu-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* GALLERY */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+.gallery-grid img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* REVIEW */
+.review-container {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.review-card {
+  background: #39633c;
+  padding: 18px;
+  border-radius: 12px;
+  width: 260px;
+}
+#contact {
+  margin-top: 20px;
+}
+/* Location (Maps) */
+#location {
+  padding: 80px 6vw; /* Padding standar untuk section */
+}
+
+#location .section-title {
+  font-size: 28px;
+  margin-bottom: 16px;
+  color: #70843a; /* Warna hijau seperti gallery */
+}
+
+.map-container {
+  width: 100%;
+  height: 250px;
+  border-radius: 10px;
+  overflow: hidden; /* Agar iframe tidak keluar batas */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* Tambahan bayangan untuk estetika */
+}
+
+.map-container iframe {
+  width: 100%;
+  height: 100%;
+  border: 0; /* Menghilangkan border default iframe */
+  border-radius: 10px; /* Konsisten dengan container */
+}
+
+@media (max-width: 768px) {
+  .map-container {
+    height: 300px; /* Tinggi lebih kecil di mobile */
+  }
+}
+
+/* WA FLOAT */
+.wa-float {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  width: 56px;
+  height: 56px;
+  background: #3fa46a;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 8px rgba(63, 164, 106, 0.5);
+  transition: background-color 0.3s ease, transform 0.3s ease;
+  z-index: 1000;
+}
+.wa-float:hover {
+  background-color: #358254;
+  transform: scale(1.1);
+}
+.wa-float img {
+  width: 28px;
+}
+
+/* FOOTER */
+footer {
+  background: #fdfdfd;
+  color: #000000;
+  padding: 16px;
+  text-align: center;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .desktop {
+    display: none;
+  }
+  .hamburger {
+    display: block;
+  }
+  /* Fix to prevent duplicate menu showing */
+  .mobile-nav {
+    z-index: 30;
+  }
+  .mobile-nav.open {
+    display: block;
+    position: fixed;
+    top: 0;
+    right: 0;
+  }
+}
+
+@media (max-width: 400px) {
+  .wa-float {
+    width: 48px;
+    height: 48px;
+    right: 12px;
+    bottom: 12px;
+  }
+  .wa-float img {
+    width: 24px;
+  }
+}
